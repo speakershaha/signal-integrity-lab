@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 500" width="1120" height="500" role="img" aria-labelledby="title desc">
+<title id="title">Two synthetic echoes and a single-delay fit</title>
+<desc id="desc">At 5 GHz the residual misses a 35 ps pair and rejects a 64 ps pair. At 2 GHz it misses both. The table compares false reports and error among accepted single echoes.</desc>
+<rect width="1120" height="500" fill="#f7fafc" rx="18"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="30" y="40" font-size="27" fill="#102e42" font-weight="700" text-anchor="start">When two echoes look like one</text>
+<text x="1090" y="39" font-size="15" fill="#435d70" font-weight="700" text-anchor="end">SYNTHETIC   /   ROUND-TRIP DELAY</text>
+<path d="M30 61 L1090 61" stroke="#d6e0e6" stroke-width="1"/>
+<text x="30" y="96" font-size="21" fill="#102e42" font-weight="700" text-anchor="start">Residual after fitting one echo</text>
+<text x="30" y="123" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">No added noise. Scores use the benchmark noise scale.</text>
+<path d="M582 85 L582 463" stroke="#d6e0e6" stroke-width="1"/>
+<path d="M72 395 L540 395" stroke="#d6e0e6" stroke-width="1"/>
+<text x="60" y="401" font-size="16" fill="#435d70" font-weight="400" text-anchor="end">0</text>
+<path d="M72 335 L540 335" stroke="#a73915" stroke-width="1.7" stroke-dasharray="6 5"/>
+<text x="60" y="341" font-size="16" fill="#435d70" font-weight="400" text-anchor="end">4</text>
+<path d="M72 275 L540 275" stroke="#d6e0e6" stroke-width="1"/>
+<text x="60" y="281" font-size="16" fill="#435d70" font-weight="400" text-anchor="end">8</text>
+<path d="M72 215 L540 215" stroke="#d6e0e6" stroke-width="1"/>
+<text x="60" y="221" font-size="16" fill="#435d70" font-weight="400" text-anchor="end">12</text>
+<path d="M72 155 L540 155" stroke="#d6e0e6" stroke-width="1"/>
+<text x="60" y="161" font-size="16" fill="#435d70" font-weight="400" text-anchor="end">16</text>
+<text x="72.0" y="422" font-size="16" fill="#435d70" font-weight="400" text-anchor="middle">0</text>
+<text x="189.0" y="422" font-size="16" fill="#435d70" font-weight="400" text-anchor="middle">20</text>
+<text x="306.0" y="422" font-size="16" fill="#435d70" font-weight="400" text-anchor="middle">40</text>
+<text x="423.0" y="422" font-size="16" fill="#435d70" font-weight="400" text-anchor="middle">60</text>
+<text x="540.0" y="422" font-size="16" fill="#435d70" font-weight="400" text-anchor="middle">80</text>
+<text x="72" y="456" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">Separation (ps)</text>
+<text x="85" y="325.0" font-size="16" fill="#a73915" font-weight="700" text-anchor="start">Reject above 4</text>
+<polyline fill="none" stroke="#006c63" stroke-width="3.5" points="77.85,394.95 83.70,394.83 89.55,394.64 95.40,394.38 101.25,394.05 107.10,393.65 112.95,393.19 118.80,392.63 124.65,391.99 130.50,391.29 136.35,390.53 142.20,389.68 148.05,388.75 153.90,387.74 159.75,386.65 165.60,385.50 171.45,384.28 177.30,382.99 183.15,381.64 189.00,380.22 194.85,378.72 200.70,377.15 206.55,375.49 212.40,373.75 218.25,371.95 224.10,370.06 229.95,368.11 235.80,366.09 241.65,364.00 247.50,361.84 253.35,359.62 259.20,357.35 265.05,355.01 270.90,352.59 276.75,350.09 282.60,347.51 288.45,344.86 294.30,342.14 300.15,339.35 306.00,336.50 311.85,333.58 317.70,330.61 323.55,327.57 329.40,324.48 335.25,321.34 341.10,318.14 346.95,314.89 352.80,311.49 358.65,308.04 364.50,304.53 370.35,300.96 376.20,297.33 382.05,293.64 387.90,289.90 393.75,286.10 399.60,282.25 405.45,278.36 411.30,274.42 417.15,270.44 423.00,266.42 428.85,262.27 434.70,258.00 440.55,253.68 446.40,249.33 452.25,244.92 458.10,240.47 463.95,235.97 469.80,231.42 475.65,226.84 481.50,222.21 487.35,217.55 493.20,212.85 499.05,208.11 504.90,203.35 510.75,198.41 516.60,193.33 522.45,188.22 528.30,183.08 534.15,177.90 540.00,172.68"/>
+<path d="M308 450 L336 450" stroke="#006c63" stroke-width="3.5"/>
+<text x="344" y="456" font-size="16" fill="#006c63" font-weight="700" text-anchor="start">5 GHz</text>
+<polyline fill="none" stroke="#2856aa" stroke-width="3.5" points="77.85,395.00 83.70,394.98 89.55,394.97 95.40,394.94 101.25,394.91 107.10,394.86 112.95,394.82 118.80,394.76 124.65,394.70 130.50,394.62 136.35,394.55 142.20,394.46 148.05,394.37 153.90,394.26 159.75,394.15 165.60,394.04 171.45,393.91 177.30,393.78 183.15,393.64 189.00,393.50 194.85,393.34 200.70,393.18 206.55,393.01 212.40,392.84 218.25,392.65 224.10,392.46 229.95,392.26 235.80,392.06 241.65,391.84 247.50,391.62 253.35,391.39 259.20,391.15 265.05,390.91 270.90,390.66 276.75,390.40 282.60,390.13 288.45,389.86 294.30,389.58 300.15,389.29 306.00,389.00 311.85,388.69 317.70,388.38 323.55,388.06 329.40,387.73 335.25,387.40 341.10,387.06 346.95,386.71 352.80,386.36 358.65,385.99 364.50,385.62 370.35,385.25 376.20,384.86 382.05,384.47 387.90,384.07 393.75,383.66 399.60,383.25 405.45,382.83 411.30,382.40 417.15,381.96 423.00,381.51 428.85,381.06 434.70,380.61 440.55,380.14 446.40,379.67 452.25,379.19 458.10,378.71 463.95,378.21 469.80,377.71 475.65,377.20 481.50,376.68 487.35,376.16 493.20,375.63 499.05,375.09 504.90,374.54 510.75,373.99 516.60,373.43 522.45,372.87 528.30,372.30 534.15,371.72 540.00,371.13" stroke-dasharray="7 4"/>
+<path d="M442 450 L470 450" stroke="#2856aa" stroke-width="3.5" stroke-dasharray="7 4"/>
+<text x="478" y="456" font-size="16" fill="#2856aa" font-weight="700" text-anchor="start">2 GHz</text>
+<circle cx="276.75" cy="350.09" r="6" fill="#a73915" stroke="white" stroke-width="2"/>
+<path d="M276.75 343.09 L276.75 304.09" stroke="#a73915" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="268.75" y="298" font-size="16" fill="#a73915" font-weight="700" text-anchor="end">35 ps  /  missed</text>
+<circle cx="446.40" cy="249.33" r="6" fill="#006c63" stroke="white" stroke-width="2"/>
+<path d="M446.4 242.33 L446.4 203.33" stroke="#006c63" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="438.4" y="197" font-size="16" fill="#006c63" font-weight="700" text-anchor="end">64 ps  /  rejected</text>
+<text x="615" y="96" font-size="21" fill="#102e42" font-weight="700" text-anchor="start">Same 480 noisy trials</text>
+<text x="615" y="123" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">Each rule can report one delay or abstain.</text>
+<text x="615" y="168" font-size="16" fill="#435d70" font-weight="700" text-anchor="start">Outcome</text>
+<text x="968" y="168" font-size="16" fill="#435d70" font-weight="700" text-anchor="end">Peak ratio</text>
+<text x="1085" y="168" font-size="16" fill="#435d70" font-weight="700" text-anchor="end">Residual</text>
+<path d="M615 182 L1085 182" stroke="#d6e0e6" stroke-width="1"/>
+<text x="615" y="211" font-size="17" fill="#102e42" font-weight="400" text-anchor="start">Pairs reported as one</text>
+<text x="968" y="211" font-size="18" fill="#102e42" font-weight="400" text-anchor="end">81 / 160</text>
+<text x="1085" y="211" font-size="18" fill="#006c63" font-weight="700" text-anchor="end">0 / 160</text>
+<path d="M615 227 L1085 227" stroke="#d6e0e6" stroke-width="1"/>
+<text x="615" y="256" font-size="17" fill="#102e42" font-weight="400" text-anchor="start">Empty cases reported</text>
+<text x="968" y="256" font-size="18" fill="#102e42" font-weight="400" text-anchor="end">0 / 80</text>
+<text x="1085" y="256" font-size="18" fill="#a73915" font-weight="700" text-anchor="end">1 / 80</text>
+<path d="M615 272 L1085 272" stroke="#d6e0e6" stroke-width="1"/>
+<text x="615" y="301" font-size="17" fill="#102e42" font-weight="400" text-anchor="start">Single echoes accepted</text>
+<text x="968" y="301" font-size="18" fill="#102e42" font-weight="400" text-anchor="end">124 / 160</text>
+<text x="1085" y="301" font-size="18" fill="#006c63" font-weight="700" text-anchor="end">127 / 160</text>
+<path d="M615 317 L1085 317" stroke="#d6e0e6" stroke-width="1"/>
+<text x="615" y="346" font-size="17" fill="#102e42" font-weight="400" text-anchor="start">Accepted MAE (ps)</text>
+<text x="968" y="346" font-size="18" fill="#102e42" font-weight="400" text-anchor="end">6.121</text>
+<text x="1085" y="346" font-size="18" fill="#a73915" font-weight="700" text-anchor="end">6.187</text>
+<path d="M615 362 L1085 362" stroke="#d6e0e6" stroke-width="1"/>
+<text x="615" y="391" font-size="17" fill="#102e42" font-weight="400" text-anchor="start">Weighted cost</text>
+<text x="968" y="391" font-size="18" fill="#102e42" font-weight="400" text-anchor="end">466</text>
+<text x="1085" y="391" font-size="18" fill="#006c63" font-weight="700" text-anchor="end">63</text>
+<text x="615" y="433" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">Each wrong report costs 5, each rejected single costs 1.</text>
+<text x="615" y="458" font-size="16" fill="#435d70" font-weight="400" text-anchor="start">Both rules withheld all 80 missing-reference cases.</text>
+</g>
+</svg>
